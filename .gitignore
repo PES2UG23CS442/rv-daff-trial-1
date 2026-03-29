@@ -1,0 +1,21 @@
+# Python environment and caches
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ROS2 generated build artifacts
+rv_daff_ws/build/
+rv_daff_ws/install/
+rv_daff_ws/log/
+
+# Runtime logs
+logs/
+*.log
+
+# OS/editor artifacts
+.DS_Store
+.vscode/.ropeproject/
+*.swp
+*.swo

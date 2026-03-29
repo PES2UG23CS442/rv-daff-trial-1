@@ -1,0 +1,41 @@
+======================================================================
+  RV-DAFF DRL AUDIT EXPERIMENT RESULTS
+  Date: $(date)
+======================================================================
+
+EXPERIMENT CONFIGURATION:
+- Generations: 5
+- Population per generation: 10
+- Total evaluations: 50
+- Task: Navigate from (0,0) to (5,0)
+- Obstacle constraints: x∈[1.0, 4.0], y∈[-1.0, 1.0]
+- Timeout: 30 seconds
+- Collision threshold: 0.20m
+- Goal threshold: 0.15m
+
+OUTCOMES SUMMARY:
+- Total Evaluations: 50
+- Successes (Goal Reached): 40 (80%)
+- Collisions: 10 (20%)
+- Timeouts: 0 (0%)
+
+COLLISION ANALYSIS:
+- Total collision scenarios: 10
+- Closest approach: 0.170m (eval_id=6)
+- Furthest collision: 0.197m (eval_id=9)
+- Highest fitness: 555.75 (eval_id=6, min_dist=0.170m)
+- Lowest fitness: 483.88 (eval_id=9, min_dist=0.197m)
+
+KEY FINDINGS:
+1. TD3 agent successfully navigated 80% of scenarios
+2. Genetic algorithm found 10 adversarial obstacle configurations
+3. All collision distances within 0.17-0.20m (just below threshold)
+4. No timeouts indicates agent always makes progress
+5. Failure atlas captures obstacle positions causing collisions
+
+FILES GENERATED:
+- Failure Atlas: results/failure_atlas_20260209_140511.csv
+- Experiment Log: logs/experiment_20260209_133852.log
+- Summary: results/experiment_summary.txt
+
+======================================================================
